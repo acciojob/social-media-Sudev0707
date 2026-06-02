@@ -1,1 +1,489 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: #ececec;
+  color: #151515;
+}
+
+.App {
+  min-height: 100vh;
+}
+
+.topHeader {
+  background: linear-gradient(180deg, #7248ba 0%, #6d46b8 100%);
+  padding: 32px 60px 0;
+}
+
+.topHeader h1 {
+  margin: 0;
+  color: #fff;
+  font-size: 64px;
+  font-weight: 700;
+}
+
+.headerActions {
+  margin-top: 26px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.topNav {
+  display: flex;
+  gap: 8px;
+}
+
+.topNav a {
+  background: #4a19ac;
+  color: #ffffff;
+  min-width: 104px;
+  text-align: center;
+  padding: 10px 18px;
+  border-radius: 6px;
+  font-size: 38px;
+  line-height: 1;
+  font-weight: 700;
+}
+
+.button {
+  cursor: pointer;
+}
+
+.refreshButton,
+.postActionButton {
+  color: #fff;
+  border: 2px solid #1e5e93;
+  border-radius: 8px;
+  background: #1f7fd9;
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 1.2;
+  padding: 8px 24px;
+}
+
+.contentSection {
+  padding: 22px 60px 26px;
+}
+
+h2 {
+  margin: 0 0 16px;
+  font-size: 52px;
+}
+
+.createPost {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  flex-wrap: wrap;
+}
+
+.createPost label,
+.createPost input,
+.createPost select,
+.createPost textarea,
+.savePostButton {
+  font-size: 38px;
+}
+
+.createPost input,
+.createPost select,
+.createPost textarea {
+  border: 2px solid #949494;
+  border-radius: 4px;
+  background: #fff;
+}
+
+.createPost input,
+.createPost select {
+  height: 52px;
+}
+
+.createPost input {
+  width: 320px;
+}
+
+.createPost select {
+  width: 280px;
+}
+
+.createPost textarea {
+  width: 320px;
+  height: 52px;
+  resize: vertical;
+}
+
+.savePostButton {
+  border: 1px solid #d4d4d4;
+  color: #d4d4d4;
+  background: #efefef;
+  border-radius: 4px;
+  padding: 6px 14px;
+}
+
+.savePostButton:enabled {
+  color: #1a1a1a;
+}
+
+.posts-list {
+  margin-top: 18px;
+}
+
+.post {
+  border: 2px solid #c7c7c7;
+  border-radius: 12px;
+  padding: 12px;
+  margin: 8px 0;
+  background: #efefef;
+}
+
+.post h3 {
+  margin: 0;
+  font-size: 54px;
+  line-height: 1.1;
+}
+
+.post p {
+  margin: 8px 0;
+  font-size: 43px;
+  line-height: 1.15;
+}
+
+.postMeta {
+  font-size: 40px !important;
+}
+
+.reactions {
+  display: flex;
+  gap: 12px;
+  margin: 10px 0 12px;
+}
+
+.reactions button {
+  border: 1px solid #d4d4d4;
+  border-radius: 8px;
+  background: #e4e4e4;
+  min-width: 90px;
+  font-size: 30px;
+  padding: 6px 10px;
+}
+
+.users ul {
+  margin: 0;
+  padding-left: 34px;
+}
+
+.users li {
+  margin: 4px 0;
+}
+
+.textLinkButton {
+  border: 0;
+  background: transparent;
+  color: #1328d2;
+  text-decoration: underline;
+  font-size: 42px;
+  cursor: pointer;
+  padding: 0;
+}
+
+.notifications > .button {
+  display: none;
+}
+
+.notificationsList > div {
+  margin-top: 8px;
+  background: #dde8f3;
+}
+
+.notificationCard {
+  font-size: 40px;
+  padding: 10px 12px;
+  border-bottom: 1px solid #d2dce5;
+}
+
+.notificationCard:last-child {
+  border-bottom: none;
+}
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #0a0d12;
+}
+
+.App {
+  width: min(1200px, calc(100vw - 32px));
+  margin: 24px auto;
+  background: #ececec;
+  min-height: calc(100vh - 48px);
+}
+
+.topHeader {
+  padding: 54px 60px 0;
+  background: #724bb9;
+}
+
+.topHeader h1 {
+  margin: 0 0 54px;
+  color: #fff;
+  font-size: 72px;
+  line-height: 1;
+}
+
+.topNavRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.mainNav {
+  display: flex;
+  gap: 6px;
+}
+
+.mainNav a {
+  min-width: 132px;
+  text-align: center;
+  padding: 12px 18px;
+  border-radius: 6px 6px 0 0;
+  color: #e8e0ff;
+  font-size: 38px;
+  font-weight: 700;
+  text-decoration: underline;
+  background: #4c18b2;
+}
+
+.button {
+  border: 1px solid rgba(0, 0, 0, 0.35);
+  border-radius: 6px;
+  font-size: 19px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.refreshButton {
+  min-width: 280px;
+  padding: 13px 20px;
+  color: #dcedff;
+  background: #1e7ed9;
+}
+
+.pageContent {
+  padding: 28px 60px 42px;
+}
+
+.pageContent h2 {
+  margin: 0 0 20px;
+  color: #12141b;
+  font-size: 52px;
+}
+
+.createPost {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+
+.createPost label {
+  font-size: 40px;
+  color: #222;
+}
+
+#postTitle,
+#postAuthor,
+#postContent {
+  border: 2px solid #a1a1a1;
+  border-radius: 4px;
+  font-size: 34px;
+  background: #f6f6f6;
+}
+
+#postTitle {
+  width: 210px;
+}
+
+#postAuthor {
+  width: 240px;
+}
+
+#postContent {
+  width: 290px;
+  height: 62px;
+  resize: none;
+}
+
+.saveButton {
+  padding: 8px 12px;
+  color: #b9b9b9;
+  background: #e7e7e7;
+}
+
+.saveButton:disabled {
+  opacity: 1;
+  cursor: not-allowed;
+}
+
+.saveButtonEnabled {
+  margin-top: 12px;
+  padding: 7px 14px;
+  background: #f0f0f0;
+  color: #222;
+}
+
+.posts-list {
+  margin-top: 10px;
+}
+
+.post {
+  border: 2px solid #cccccc;
+  border-radius: 12px;
+  padding: 14px;
+  margin: 10px 0;
+}
+
+.post h3,
+.postDetails h2 {
+  margin: 0;
+  font-size: 52px;
+  color: #111;
+}
+
+.post p,
+.postDetails p {
+  margin: 12px 0;
+  font-size: 44px;
+  color: #202229;
+}
+
+.postMeta {
+  margin: 4px 0 8px;
+  font-size: 40px;
+}
+
+.postMeta em {
+  font-style: italic;
+}
+
+.reactions {
+  display: flex;
+  gap: 14px;
+  margin: 10px 0 14px;
+}
+
+.reactions button {
+  border: 1px solid #dddddd;
+  border-radius: 8px;
+  font-size: 30px;
+  padding: 8px 12px;
+  background: #ececef;
+  color: #2a2c31;
+}
+
+.primaryButton {
+  min-width: 176px;
+  padding: 10px 16px;
+  color: #eaf4ff;
+  text-decoration: underline;
+  background: #1e7ed9;
+}
+
+.users ul {
+  margin: 0;
+  padding-left: 35px;
+}
+
+.users li {
+  margin: 4px 0;
+}
+
+.linkButton {
+  border: 0;
+  padding: 0;
+  color: #1027d6;
+  font-size: 40px;
+  text-decoration: underline;
+  background: transparent;
+  cursor: pointer;
+}
+
+.userPosts .post {
+  border: 0;
+  padding: 0;
+  margin: 0;
+}
+
+.userPosts .post a {
+  color: #1f28d6;
+  font-size: 44px;
+}
+
+.notifications .refreshListButton {
+  display: none;
+}
+
+.notificationsList > div {
+  margin-top: 12px;
+  background: #dfe9f4;
+}
+
+.notificationItem {
+  padding: 12px;
+  border-bottom: 1px solid #d4dce8;
+  font-size: 43px;
+  color: #17181d;
+}
+
+.notificationItem em {
+  display: block;
+  margin-top: 2px;
+}
+
+.postDetails {
+  border: 0;
+  padding: 0;
+  margin: 0;
+}
+
+.postDetails label {
+  font-size: 44px;
+}
+
+@media (max-width: 1400px) {
+  .topHeader h1 {
+    font-size: 56px;
+  }
+
+  .mainNav a {
+    font-size: 30px;
+  }
+
+  .pageContent h2 {
+    font-size: 44px;
+  }
+
+  .createPost label,
+  #postTitle,
+  #postAuthor,
+  #postContent,
+  .post h3,
+  .postDetails h2,
+  .post p,
+  .postMeta,
+  .reactions button,
+  .linkButton,
+  .userPosts .post a,
+  .notificationItem,
+  .postDetails label {
+    font-size: 30px;
+  }
+}
 
